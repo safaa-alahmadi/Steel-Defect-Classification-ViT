@@ -1,0 +1,3 @@
+model,best_val_acc,best_epoch,test_accuracy,precision_macro,recall_macro,f1_macro,params,train_time_s,infer_ms_per_image
+ViT,0.9852,72,0.9481,0.9507,0.9481,0.9479,209734,150.7089,0.1639
+CNN,1.0,54,0.9889,0.9889,0.9889,0.9888,98406,132.2331,0.0606

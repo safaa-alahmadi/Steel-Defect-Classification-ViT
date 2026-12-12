@@ -1,0 +1,7 @@
+class,precision,recall,f1,support
+Crazing,0.9574,1.0,0.9783,45
+Inclusion,0.9231,0.8,0.8571,45
+Patches,1.0,1.0,1.0,45
+Pitted Surface,0.8235,0.9333,0.875,45
+Rolled-in Scale,1.0,1.0,1.0,45
+Scratches,1.0,0.9556,0.9773,45
