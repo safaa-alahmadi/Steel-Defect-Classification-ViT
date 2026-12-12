@@ -131,13 +131,6 @@ The data acquisition cell also installs `unrar` when extracting a RAR archive. T
 
 New notebook runs generate filenames with underscores (e.g., `results_summary.csv`, `cm_ViT.png`, `vit_best.pt`), which differ slightly from some filenames in the original results archive. Download the generated results before ending the Colab session if you want to preserve them.
 
-## Limitations and Future Work
-
-- The reported results are based on one dataset, one stratified split and one random seed.
-- Only 45 test images per class were used.
-- The detected duplicate group was not removed or explicitly kept within a single split; its potential effect should be checked before making strong generalization claims.
-- The results do not establish that CNNs outperform Vision Transformers in general.
-- Future work could include repeated experiments across different seeds, duplicate-aware splitting, external datasets, higher input resolutions and pretrained Vision Transformers.
 
 ## References
 
