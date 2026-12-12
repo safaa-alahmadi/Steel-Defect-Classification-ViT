@@ -1,8 +1,4 @@
-# Steel Surface Defect Classification with Vision Transformer (ViT)
-
-**Course:** Digital Image Processing and Pattern Recognition  
-**Application:** Industrial / Automated Quality Inspection  
-**Framework:** PyTorch | **Environment:** Google Colab
+# Steel Surface Defect Classification with Vision Transformer (ViT)  
 
 ## Project Overview
 
